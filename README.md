@@ -1,13 +1,18 @@
 # JuniperMarket Retail Sales & Inventory Analytics
 
-## 项目定位
-    
-    - 面向中小型母婴零售商的业务主管，开发了一套按周更新的 Power BI 经营看板。原有云端零售系统查询和导出耗时，销售订单、商品明细与库存流水又分散在多份报表中。我将这些数据整合到统一的分析模型，让主管可以从门店销售变化下钻到品类和单品，查看毛利表现，并筛选动销慢、库存周转时间长的商品。
+## Project Overview
 
-## 项目职责
+I built a weekly Power BI dashboard for managers at small and midsize retailers that sell maternity and baby products. Querying and exporting data from the existing cloud retail system was slow, and sales orders, item-level sales, and inventory movements were spread across separate reports. I brought those sources into a single analytical model so managers could drill down from store sales trends to categories and individual products, review gross profit, and identify slow-selling products and items with long inventory turnover times.
 
-    - 我独立负责项目从立项、需求沟通到看板交付和每周更新流程设计的全过程。我与业务主管确认需要回答的经营问题，据此确定数据粒度和指标口径，完成 Python 和 SQL 数据处理、Power BI 数据建模与交互页面设计，并将源文件导出后的拼接、关联、金额核对和分析数据输出整理为可重复执行的脚本。
+## My Role
 
-## 技术流程
-    - 与主管明确经营问题 → 盘点源报表与导出限制 → 确定指标口径和数据粒度 → 用 Python、SQL 整合数据并对账 → 建立 Power BI 模型与交互看板 → 固化每周更新流程
+I led the project from initial scoping and requirements through dashboard delivery and designed the weekly refresh process. I worked with managers to identify the business questions the dashboard needed to answer, then defined the data grain and how each metric would be calculated. I prepared the data in Python and SQL, built the Power BI model, and designed the interactive report pages. I also turned the recurring work of combining exports, joining datasets, reconciling amounts, and generating analysis-ready files into repeatable scripts.
 
+## Workflow
+
+1. Identify the business questions with retail managers.
+2. Inventory the source reports and document export limits.
+3. Define the data grain and metric calculations.
+4. Combine the data and reconcile amounts using Python and SQL.
+5. Build the Power BI model and interactive dashboard.
+6. Establish the weekly refresh process.
