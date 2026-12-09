@@ -1,0 +1,179 @@
+{
+  "composite_key_matches": 86603,
+  "orders_by_status": {
+    "Completed": 34243,
+    "Canceled": 860,
+    "Return": 876
+  },
+  "completed_orders_by_channel": {
+    "DoorDash": 3101,
+    "Instacart": 2724,
+    "Retail Store": 21941,
+    "Uber Delivery": 2029,
+    "Web": 4448
+  },
+  "completed_net_sales_by_month_usd": {
+    "2025-01": "84134.75",
+    "2025-02": "78757.75",
+    "2025-03": "86521.94",
+    "2025-04": "78378.82",
+    "2025-05": "84489.23",
+    "2025-06": "85372.98",
+    "2025-07": "87543.39",
+    "2025-08": "89941.68",
+    "2025-09": "81812.44",
+    "2025-10": "85585.60",
+    "2025-11": "82879.34",
+    "2025-12": "84772.76",
+    "2026-01": "87361.39",
+    "2026-02": "76021.91",
+    "2026-03": "83965.32",
+    "2026-04": "84046.33",
+    "2026-05": "75523.19",
+    "2026-06": "74224.52",
+    "2026-07": "76928.68",
+    "2026-08": "74890.22",
+    "2026-09": "68233.12",
+    "2026-10": "68694.24",
+    "2026-11": "64117.89"
+  },
+  "gift_lines": 1816,
+  "sales_lines_with_stock_check": 39104,
+  "inventory_movements_by_status": {
+    "Completed": 43513,
+    "Voided": 57
+  },
+  "daily_inventory_rows": 217100,
+  "zero_stock_snapshots": 1639,
+  "currency": "USD",
+  "timezone": "America/Los_Angeles",
+  "sales_start": "2025-01-01",
+  "inventory_start": "2026-01-01",
+  "end": "2026-11-30",
+  "stores_configured": 10,
+  "products_configured": 200,
+  "seed": 20261106,
+  "date_coverage": {
+    "retail_sales_detail": {
+      "first_date": "2025-01-01",
+      "last_date": "2026-11-30",
+      "covered_days": 699,
+      "missing_dates": [],
+      "out_of_range_dates": []
+    },
+    "sales_by_product": {
+      "first_date": "2025-01-01",
+      "last_date": "2026-11-30",
+      "covered_days": 699,
+      "missing_dates": [],
+      "out_of_range_dates": []
+    },
+    "sales_by_order": {
+      "first_date": "2025-01-01",
+      "last_date": "2026-11-30",
+      "covered_days": 699,
+      "missing_dates": [],
+      "out_of_range_dates": []
+    },
+    "inventory_movements": {
+      "first_date": "2026-01-01",
+      "last_date": "2026-11-30",
+      "covered_days": 334,
+      "missing_dates": [],
+      "out_of_range_dates": []
+    },
+    "daily_ending_inventory": {
+      "first_date": "2026-01-01",
+      "last_date": "2026-11-30",
+      "covered_days": 334,
+      "missing_dates": [],
+      "out_of_range_dates": []
+    }
+  },
+  "comparable_year_to_date": [
+    {
+      "month": 1,
+      "cumulative_2025_usd": "84134.75",
+      "cumulative_2026_usd": "87361.39",
+      "gap_usd": "-3226.64",
+      "change_percent": "3.84"
+    },
+    {
+      "month": 2,
+      "cumulative_2025_usd": "162892.50",
+      "cumulative_2026_usd": "163383.30",
+      "gap_usd": "-490.80",
+      "change_percent": "0.30"
+    },
+    {
+      "month": 3,
+      "cumulative_2025_usd": "249414.44",
+      "cumulative_2026_usd": "247348.62",
+      "gap_usd": "2065.82",
+      "change_percent": "-0.83"
+    },
+    {
+      "month": 4,
+      "cumulative_2025_usd": "327793.26",
+      "cumulative_2026_usd": "331394.95",
+      "gap_usd": "-3601.69",
+      "change_percent": "1.10"
+    },
+    {
+      "month": 5,
+      "cumulative_2025_usd": "412282.49",
+      "cumulative_2026_usd": "406918.14",
+      "gap_usd": "5364.35",
+      "change_percent": "-1.30"
+    },
+    {
+      "month": 6,
+      "cumulative_2025_usd": "497655.47",
+      "cumulative_2026_usd": "481142.66",
+      "gap_usd": "16512.81",
+      "change_percent": "-3.32"
+    },
+    {
+      "month": 7,
+      "cumulative_2025_usd": "585198.86",
+      "cumulative_2026_usd": "558071.34",
+      "gap_usd": "27127.52",
+      "change_percent": "-4.64"
+    },
+    {
+      "month": 8,
+      "cumulative_2025_usd": "675140.54",
+      "cumulative_2026_usd": "632961.56",
+      "gap_usd": "42178.98",
+      "change_percent": "-6.25"
+    },
+    {
+      "month": 9,
+      "cumulative_2025_usd": "756952.98",
+      "cumulative_2026_usd": "701194.68",
+      "gap_usd": "55758.30",
+      "change_percent": "-7.37"
+    },
+    {
+      "month": 10,
+      "cumulative_2025_usd": "842538.58",
+      "cumulative_2026_usd": "769888.92",
+      "gap_usd": "72649.66",
+      "change_percent": "-8.62"
+    },
+    {
+      "month": 11,
+      "cumulative_2025_usd": "925417.92",
+      "cumulative_2026_usd": "834006.81",
+      "gap_usd": "91411.11",
+      "change_percent": "-9.88"
+    }
+  ],
+  "bi_ready_validation": {
+    "mysql_version": "8.0.46",
+    "orders": 34243,
+    "product_lines": 83640,
+    "daily_inventory_rows": 217100,
+    "completed_sales_usd": "1844197.49"
+  }
+}

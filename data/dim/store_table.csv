@@ -1,0 +1,11 @@
+﻿store_code,store_name,last_order_datetime,last_order_date,store_address,longitude,latitude,operating_status
+US-ST0001,Juniper Demo Market - Portland 01,2026-11-30 16:40,2026-11-30,,-122.65504,45.53532,Still Operating
+US-ST0002,Juniper Demo Market - Salem 02,2026-11-30 16:40,2026-11-30,,-123.02410,44.92625,Still Operating
+US-ST0003,Juniper Demo Market - Eugene 03,2026-11-30 17:30,2026-11-30,,-123.11518,44.06339,Still Operating
+US-ST0004,Juniper Demo Market - Bend 04,2026-11-30 17:30,2026-11-30,,-121.29947,44.05229,Still Operating
+US-ST0005,Juniper Demo Market - Medford 05,2026-11-30 16:40,2026-11-30,,-122.84651,42.33410,Still Operating
+US-ST0006,Juniper Demo Market - Corvallis 06,2026-11-30 16:40,2026-11-30,,-123.28468,44.56888,Still Operating
+US-ST0007,Juniper Demo Market - Beaverton 07,2026-11-30 17:30,2026-11-30,,-122.82092,45.47810,Still Operating
+US-ST0008,Juniper Demo Market - Hillsboro 08,2026-11-30 17:30,2026-11-30,,-122.94147,45.52189,Still Operating
+US-ST0009,Juniper Demo Market - Gresham 09,2026-11-30 16:40,2026-11-30,,-122.43346,45.49599,Still Operating
+US-ST0010,Juniper Demo Market - Springfield 10,2026-11-30 16:40,2026-11-30,,-122.97681,44.05575,Still Operating
