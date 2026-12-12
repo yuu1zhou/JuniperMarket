@@ -2,13 +2,16 @@
 
 ## Project Overview
 
-The weekly Power BI dashboard helps managers at small and midsize maternity and baby retailers see where sales have changed and which products need a closer look. The cloud retail system was slow to query and export, and it kept sales orders, item-level sales, and inventory movements in separate reports. A single model brings those records together so managers can trace a store-level sales trend to a category or product, review gross profit, and check how quickly stock is selling.
+This Power BI demo uses synthetic data to illustrate the sales and inventory reporting solution I built for a local maternity and baby retailer with 20+ stores.
+
+- The weekly Power BI dashboard helps managers at midsize maternity and baby retailers see where sales have changed and which products need a closer look. 
+- The cloud retail system was slow to query and export, and it kept sales orders, item-level sales, and inventory movements in separate reports. A single source-integrated model brings those records together so managers can trace a store-level sales trend to a category or product, review gross profit, and check how quickly stock is selling.
 
 ![Power BI Overview at the default filters for 2026, ISO weeks 1 through 49, showing net sales, store rankings, and sales by channel.](docs/images/overview-default.jpg)
 
-## My Role
+## Role & Responsibility
 
-My role as project lead covered scoping, dashboard delivery, and the design of the weekly refresh. The work included three main responsibilities.
+As the lead of this independent data project, my role covered scoping, dashboard delivery, and the design of the weekly refresh. The work included three main responsibilities.
 
 - **Requirements and metrics.** Worked with retail managers to identify the questions behind their weekly reviews, then defined what each data row represented and how each metric was calculated.
 - **Data preparation and refresh.** Developed reusable Python and SQL scripts to combine exports, join datasets, reconcile amounts, and produce analysis-ready files for the weekly refresh.
@@ -22,6 +25,18 @@ My role as project lead covered scoping, dashboard delivery, and the design of t
 4. Combine the data and reconcile amounts using Python and SQL.
 5. Build the Power BI model and interactive dashboard.
 6. Establish the weekly refresh process.
+
+### Dashboard data flow
+
+The dashboard brings together three levels of detail. Item sales show which products sold, order totals show how much each transaction was worth, and daily closing balances show how many units remained at each store. The diagram traces the source reports, joins, and filters behind those three tables.
+
+[![Dashboard data flow from retail exports to item sales, order totals, and daily inventory by store and SKU.](docs/images/dashboard-flow.png)](docs/images/dashboard-flow.png)
+
+### Refresh automation
+
+Each refresh starts with manual exports from the cloud portal. Python combines the exports and updates the MySQL tables. SQL joins the sales records and prepares daily inventory balances, which Python combines across quarterly files. Power Query loads the sales outputs into Power BI.
+
+[![Refresh workflow showing the manual exports, Python updates, MySQL joins, quarterly inventory files, and Power Query imports.](docs/images/automation-flow.png)](docs/images/automation-flow.png)
 
 ## Example walkthrough: Tracing a widening sales gap
 
