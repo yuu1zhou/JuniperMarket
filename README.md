@@ -42,7 +42,7 @@ Each refresh starts with manual exports from the cloud portal. Python combines t
 
 **Where did the sales shortfall build from Week 25 onward, and which products should a store manager check first?**
 
-At **Medford 05**, **Demo Harbor Body Wash – Pack 2** and **Demo Cedar Body Wash – Pack 2** accounted for **64.6%** of the store’s Body Wash shortfall. Both went weeks without a sale while daily inventory records showed stock on hand. [Explore the public Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmJlMjFhMTgtZjM5OS00Nzg1LWE0OTQtZTAxMWIyNTdmNGRmIiwidCI6ImE0MjZlMGU1LWJhZTItNDQyMy05ZmI3LTM5NDdhYTA4NThhOSIsImMiOjEwfQ%3D%3D)
+At **Medford 05**, **Demo Harbor Body Wash – Pack 2** and **Demo Cedar Body Wash – Pack 2** accounted for **64.6%** of the store’s Body Wash shortfall. Both went weeks without a sale while daily inventory records showed stock on hand. [Explore the public Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjQ5NjQ0YjgtMTVkYy00M2NhLWJkZWQtNzc5MzFlYzI4OTY1IiwidCI6ImE0MjZlMGU1LWJhZTItNDQyMy05ZmI3LTM5NDdhYTA4NThhOSIsImMiOjEwfQ%3D%3D)
 
 The comparison covers **June 15–November 6, 2026** and the same dates in 2025. June 15 marks the start of ISO Week 25. November 6 is the last date supported by the turnover and no-sales measures. The sales screenshots show **Weeks 25–44, through November 1**, the last complete week in the comparison. The inventory screenshots cover the full period through November 6.
 
