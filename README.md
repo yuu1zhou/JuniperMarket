@@ -1,3 +1,5 @@
+**Tech Stack:** Python (pandas, SQLAlchemy), MySQL, Power BI (DAX, Power Query M, Semantic Modeling)
+
 # JuniperMarket Retail Sales & Inventory Analytics
 
 ## Project Overview
@@ -7,7 +9,7 @@ This Power BI demo uses synthetic data to illustrate the sales and inventory rep
 - The weekly Power BI dashboard helps managers at midsize maternity and baby retailers see where sales have changed and which products need a closer look. 
 - The cloud retail system was slow to query and export, and it kept sales orders, item-level sales, and inventory movements in separate reports. A single source-integrated model brings those records together so managers can trace a store-level sales trend to a category or product, review gross profit, and check how quickly stock is selling.
 
-![Power BI Overview at the default filters for 2026, ISO weeks 1 through 49, showing net sales, store rankings, and sales by channel.](docs/images/overview-default.jpg)
+![Overview at the default 2026 filters, ISO Weeks 1–49. Net sales through November 30 are $834.01k, down 9.9% year over year.](docs/images/overview-default.jpg)
 
 ## Role & Responsibility
 
@@ -42,38 +44,49 @@ Each refresh starts with manual exports from the cloud portal. Python combines t
 
 **Where did the sales shortfall build from Week 25 onward, and which products should a store manager check first?**
 
-At **Medford 05**, **Demo Harbor Body Wash – Pack 2** and **Demo Cedar Body Wash – Pack 2** accounted for **64.6%** of the store’s Body Wash shortfall. Both went weeks without a sale while daily inventory records showed stock on hand. [Explore the public Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjQ5NjQ0YjgtMTVkYy00M2NhLWJkZWQtNzc5MzFlYzI4OTY1IiwidCI6ImE0MjZlMGU1LWJhZTItNDQyMy05ZmI3LTM5NDdhYTA4NThhOSIsImMiOjEwfQ%3D%3D)
+At **Medford 05**, **Demo Harbor Body Wash – Pack 2** and **Demo Cedar Body Wash – Pack 2** accounted for **64.6%** of the store’s Body Wash shortfall. Both went weeks without a sale while daily inventory records showed stock on hand. [Explore the public Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmNjNDAyYjItOTFkNy00OWFlLWFmYzgtZDU3YjE3OWM0NjBjIiwidCI6ImE0MjZlMGU1LWJhZTItNDQyMy05ZmI3LTM5NDdhYTA4NThhOSIsImMiOjEwfQ%3D%3D)
 
-The comparison covers **June 15–November 6, 2026** and the same dates in 2025. June 15 marks the start of ISO Week 25. November 6 is the last date supported by the turnover and no-sales measures. The sales screenshots show **Weeks 25–44, through November 1**, the last complete week in the comparison. The inventory screenshots cover the full period through November 6.
+The walkthrough compares **June 15–November 6, 2026** with the same dates in 2025. The sales screenshots cover **ISO Weeks 25–44** (June 15–November 1), the 20 complete weeks in that window. The inventory screenshots include the final five days through November 6.
 
 ### 1. Overview → Stores
 
-On Overview, the cumulative net sales gap grew from **$12,989 at the end of Week 25** to **$76,662 at the end of Week 44**. The **YoY Sales Shortfall** column on Stores shows that all 10 locations contributed. Eugene 03 had the largest shortfall through Week 44. By November 6, **Corvallis 06 (12.3%)**, **Eugene 03 (12.0%)**, and **Beaverton 07 (11.6%)** accounted for the largest shares of the **$68,674** shortfall since June 15.
+On Overview, the **year-to-date net sales gap** widened from **$9,954 at the end of Week 25** to **$73,100 at the end of Week 44**. The Stores table isolates the change during Weeks 25–44. All 10 stores contributed to the **$64,331** shortfall over those weeks, with **Eugene 03** accounting for the largest share.
 
-![Overview with all stores selected. The 2025 and 2026 cumulative sales lines diverge between ISO Weeks 25 and 44.](docs/images/walkthrough/overview.jpg)
+Including November 2–6 brings the shortfall since June 15 to **$68,674**. The three largest contributors over that period were **Corvallis 06 (12.3%)**, **Eugene 03 (12.0%)**, and **Beaverton 07 (11.6%)**.
 
-![Stores ranked by year-over-year sales shortfall through Week 44. Eugene, Corvallis, and Beaverton are the first three rows.](docs/images/walkthrough/stores.jpg)
+![Overview for Weeks 25–44. The gap between the 2025 and 2026 cumulative net sales lines widens over the selected weeks.](docs/images/walkthrough/overview.jpg)
+
+![Stores ranked by YoY Sales Shortfall for Weeks 25–44, with Eugene 03 first and its monthly sales and order trends below.](docs/images/walkthrough/stores.jpg)
 
 ### 2. Stores → Categories
 
-**Personal Care** had the largest department decline, down **$30.61k** through Week 44. By November 6, its sales were down **$32,242**, or **47.0%** of the chainwide shortfall. It also had the largest dollar decline in **six of the 10 stores**. The store breakdown shows a different pattern for Baby Care and Household. Eugene 03, Hillsboro 08, Corvallis 06, and Beaverton 07 accounted for **68.7%** of the Baby Care shortfall. Gresham 09, Salem 02, and Springfield 10 accounted for **41.0%** of the Household shortfall.
+In the **Sales by Department** table, **Personal Care** had the largest decline through Week 44, down **$30.61k**. The table compares matching calendar dates, while the waterfall above compares matching ISO weeks.
 
-![Categories at the Week 44 checkpoint. The Sales by Department table shows Personal Care with the largest YoY Sales Shortfall, $30.61k.](docs/images/walkthrough/categories.jpg)
+Through November 6, Personal Care accounted for **$32,242**, or **47.0%** of the chainwide shortfall. It had the largest dollar decline in **six of the 10 stores**. Four stores (Eugene 03, Hillsboro 08, Corvallis 06, and Beaverton 07) accounted for **68.7%** of the Baby Care shortfall. Three stores (Gresham 09, Salem 02, and Springfield 10) accounted for **41.0%** of the Household shortfall.
+
+![Categories for Weeks 25–44. Personal Care leads the YoY Sales Shortfall column in the Sales by Department table at $30.61k.](docs/images/walkthrough/categories.jpg)
 
 ### 3. Categories → Brand & SKU
 
-Within Personal Care, **Bath & Body → Body Wash** had the largest subcategory decline through November 6, down **$6,713.68**. **Medford 05** accounted for **$1,308.71**, the largest Body Wash decline of any store. For Medford’s Body Wash products, the **YoY Sales Shortfall** column on Brand & SKU shows the two largest declines. Harbor Pack 2 was down **$461.52** and Cedar Pack 2 was down **$383.78**. Both already led the decline in the Week 44 screenshot, when Cedar’s shortfall was **$368.79**.
+Within Personal Care, **Bath & Body → Body Wash** had the largest subcategory decline through November 6, down **$6,713.68**. **Medford 05** accounted for **$1,308.71**, the largest Body Wash decline of any store.
 
-![Brand & SKU filtered to Medford 05 and Body Wash. The Sales by SKU table shows the Week 44 shortfalls for Harbor Pack 2 and Cedar Pack 2.](docs/images/walkthrough/products.jpg)
+The **Sales by SKU** table shows that Harbor Pack 2 and Cedar Pack 2 already had the two largest shortfalls at Medford through Week 44, at **$461.52** and **$368.79**. By November 6, Harbor’s shortfall was unchanged and Cedar’s had reached **$383.78**. Together they accounted for **$845.30** of the store’s Body Wash decline.
+
+![Brand & SKU filtered to Medford 05 and Body Wash. The Week 44 shortfalls are $461.52 for Harbor Pack 2 and $368.79 for Cedar Pack 2.](docs/images/walkthrough/products.jpg)
 
 ### 4. Inventory Turnover → Inventory Lookup
 
-At Medford, Harbor sold **22 units** over **June 15–November 6** and went **27 consecutive days without a sale** (June 15–July 11). Cedar sold **31 units** and went **21 consecutive days without a sale** (August 4–24). Inventory Lookup shows **11 units** at every daily close during Harbor’s streak and **3 units** during Cedar’s. Both products had valid, positive closing balances on **all 145 days**.
+At Medford 05, **Inventory Turnover** shows that Harbor sold **22 units** and averaged **9.3 units** on hand per day from June 15 through November 6. Cedar sold **31 units** and averaged **7.5 units** on hand.
 
-The turnover page shows average daily inventory of **18.6 units for Harbor** and **15.0 for Cedar**. The model contains two identical balance records per product per day at Medford, and the turnover measure sums both. Counting each daily close once gives **9.3** and **7.5 units**, respectively.
+**Inventory Lookup** shows valid, positive closing balances for both products on **all 145 days**, including their longest stretches without a sale.
 
-**Harbor is the first priority for a shelf and backroom check.** It had the larger sales decline and the longer stretch without a sale. If the physical count matches the recorded balance and Harbor is easy to find on the shelf, shelf placement and promotions are worth reviewing. The same checks apply to Cedar.
+| Product | Longest stretch without a sale | Ending inventory each day during that stretch |
+| --- | --- | ---: |
+| Harbor Pack 2 | 27 days (June 15–July 11) | 11 units |
+| Cedar Pack 2 | 21 days (August 4–24) | 3 units |
 
-![Inventory Turnover for both Medford products over 145 days. Harbor shows 22 units sold and 18.6 average daily inventory. Cedar shows 31 and 15.0.](docs/images/walkthrough/turnover.jpg)
+**Check Harbor first.** It had the larger sales decline and the longer stretch without a sale. Positive closing balances leave open the possibility that stock stayed in the backroom or was hard to find on the shelf. The first step is to compare the shelf and backroom counts with the recorded balance. If the counts agree and the product is easy to find, review placement and promotions. The same checks apply to Cedar.
 
-![Inventory Lookup for Harbor Body Wash Pack 2 at Medford 05. The first daily records of the no-sales streak show 11 units of ending inventory and a Valid status.](docs/images/walkthrough/lookup.jpg)
+![Inventory Turnover at Medford 05 over 145 days. Harbor sold 22 units and averaged 9.3 units on hand. Cedar sold 31 and averaged 7.5.](docs/images/walkthrough/turnover.jpg)
+
+![Inventory Lookup at Medford 05. Harbor Pack 2 closed each day from June 15 through July 11 with 11 units and a Valid status.](docs/images/walkthrough/lookup.jpg)
